@@ -1,0 +1,42 @@
+
+.sidebar {
+  width: 213px;
+  min-height: 100vh;
+  background-color: #18332F;
+  padding: 28px 14px;
+  flex-shrink: 0;
+}
+
+.brand {
+  padding: 0 10px;
+  margin-bottom: 38px;
+}
+
+.brand h2 {
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 20px;
+}
+
+.brand p {
+  color: #B8CCC7;
+  font-size: 14px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+}
+
+.activeLink {
+  display: block;
+  padding: 13px 11px;
+  background-color: #215C52;
+  border-radius: 12px;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}

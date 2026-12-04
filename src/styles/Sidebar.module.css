@@ -1,0 +1,33 @@
+.sidebar {
+  position: sticky;
+  top: 0;
+  width: 244px;
+  height: 100vh;
+  min-height: 620px;
+  flex: 0 0 244px;
+  padding: 30px 19px;
+  box-sizing: border-box;
+  background: #17243a;
+  color: #fff;
+}
+.brand { margin: 0 0 49px; padding: 0 9px; }
+.brand h2 { margin: 0 0 7px; color: #fff; font-size: 21px; font-weight: 760; letter-spacing: 1.8px; }
+.brand p { margin: 0; color: #aab6c8; font-size: 12px; }
+.navigation { display: flex; flex-direction: column; gap: 7px; }
+.activeLink {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 13px;
+  border-radius: 9px;
+  background: #2b3b56;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 650;
+}
+.activeLink::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #85c9b1; }
+
+@media (max-width: 1023px) {
+  .sidebar { display: none; }
+}

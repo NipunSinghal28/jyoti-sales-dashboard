@@ -1,0 +1,362 @@
+[
+  {
+    "id": "TXN-1001",
+    "date": "2026-11-01",
+    "product": "Travel pouch",
+    "quantity": 3,
+    "unitPrice": 890,
+    "amount": 2670,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1002",
+    "date": "2026-11-01",
+    "product": "Travel pouch",
+    "quantity": 2,
+    "unitPrice": 890,
+    "amount": 1780,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1003",
+    "date": "2026-11-02",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Refunded",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1004",
+    "date": "2026-11-02",
+    "product": "Travel pouch",
+    "quantity": 4,
+    "unitPrice": 890,
+    "amount": 3560,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1005",
+    "date": "2026-11-03",
+    "product": "Notebook set",
+    "quantity": 4,
+    "unitPrice": 450,
+    "amount": 1800,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1006",
+    "date": "2026-11-03",
+    "product": "Notebook set",
+    "quantity": 1,
+    "unitPrice": 450,
+    "amount": 450,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1007",
+    "date": "2026-11-04",
+    "product": "Travel pouch",
+    "quantity": 3,
+    "unitPrice": 890,
+    "amount": 2670,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1008",
+    "date": "2026-11-04",
+    "product": "Travel pouch",
+    "quantity": 3,
+    "unitPrice": 890,
+    "amount": 2670,
+    "status": "Refunded",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1009",
+    "date": "2026-11-05",
+    "product": "Desk lamp",
+    "quantity": 1,
+    "unitPrice": 1290,
+    "amount": 1290,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1010",
+    "date": "2026-11-05",
+    "product": "Storage tray",
+    "quantity": 3,
+    "unitPrice": 690,
+    "amount": 2070,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1011",
+    "date": "2026-11-06",
+    "product": "Notebook set",
+    "quantity": 3,
+    "unitPrice": 450,
+    "amount": 1350,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1012",
+    "date": "2026-11-06",
+    "product": "Desk lamp",
+    "quantity": 3,
+    "unitPrice": 1290,
+    "amount": 3870,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1013",
+    "date": "2026-11-07",
+    "product": "Desk lamp",
+    "quantity": 3,
+    "unitPrice": 1290,
+    "amount": 3870,
+    "status": "Pending",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1014",
+    "date": "2026-11-07",
+    "product": "Travel pouch",
+    "quantity": 1,
+    "unitPrice": 890,
+    "amount": 890,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1015",
+    "date": "2026-11-08",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1016",
+    "date": "2026-11-08",
+    "product": "Desk lamp",
+    "quantity": 1,
+    "unitPrice": 1290,
+    "amount": 1290,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1017",
+    "date": "2026-11-09",
+    "product": "Travel pouch",
+    "quantity": 1,
+    "unitPrice": 890,
+    "amount": 890,
+    "status": "Pending",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1018",
+    "date": "2026-11-09",
+    "product": "Travel pouch",
+    "quantity": 2,
+    "unitPrice": 890,
+    "amount": 1780,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1019",
+    "date": "2026-11-10",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1020",
+    "date": "2026-11-10",
+    "product": "Notebook set",
+    "quantity": 3,
+    "unitPrice": 450,
+    "amount": 1350,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1021",
+    "date": "2026-11-11",
+    "product": "Desk lamp",
+    "quantity": 1,
+    "unitPrice": 1290,
+    "amount": 1290,
+    "status": "Pending",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1022",
+    "date": "2026-11-11",
+    "product": "Storage tray",
+    "quantity": 1,
+    "unitPrice": 690,
+    "amount": 690,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1023",
+    "date": "2026-11-12",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1024",
+    "date": "2026-11-12",
+    "product": "Storage tray",
+    "quantity": 4,
+    "unitPrice": 690,
+    "amount": 2760,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1025",
+    "date": "2026-11-13",
+    "product": "Travel pouch",
+    "quantity": 4,
+    "unitPrice": 890,
+    "amount": 3560,
+    "status": "Pending",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1026",
+    "date": "2026-11-13",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1027",
+    "date": "2026-11-14",
+    "product": "Notebook set",
+    "quantity": 1,
+    "unitPrice": 450,
+    "amount": 450,
+    "status": "Pending",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1028",
+    "date": "2026-11-14",
+    "product": "Storage tray",
+    "quantity": 4,
+    "unitPrice": 690,
+    "amount": 2760,
+    "status": "Refunded",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1029",
+    "date": "2026-11-15",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1030",
+    "date": "2026-11-15",
+    "product": "Travel pouch",
+    "quantity": 3,
+    "unitPrice": 890,
+    "amount": 2670,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1031",
+    "date": "2026-11-16",
+    "product": "Travel pouch",
+    "quantity": 4,
+    "unitPrice": 890,
+    "amount": 3560,
+    "status": "Pending",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1032",
+    "date": "2026-11-16",
+    "product": "Desk lamp",
+    "quantity": 4,
+    "unitPrice": 1290,
+    "amount": 5160,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1033",
+    "date": "2026-11-17",
+    "product": "Notebook set",
+    "quantity": 4,
+    "unitPrice": 450,
+    "amount": 1800,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1034",
+    "date": "2026-11-17",
+    "product": "Notebook set",
+    "quantity": 2,
+    "unitPrice": 450,
+    "amount": 900,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TXN-1035",
+    "date": "2026-11-18",
+    "product": "Travel pouch",
+    "quantity": 4,
+    "unitPrice": 890,
+    "amount": 3560,
+    "status": "Refunded",
+    "channel": "Online"
+  },
+  {
+    "id": "TXN-1036",
+    "date": "2026-11-18",
+    "product": "Desk lamp",
+    "quantity": 1,
+    "unitPrice": 1290,
+    "amount": 1290,
+    "status": "Paid",
+    "channel": "Retail"
+  }
+]
